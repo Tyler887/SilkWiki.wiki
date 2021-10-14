@@ -5,5 +5,5 @@ You can test Markdown here. Your content will not stay, this sandbox will be cle
 Click [here](https://github.com/Tyler887/SilkWiki/wiki/SilkWiki%40Sandbox/_edit) to test it out.
 
 <!---
-Welcome. Leave this part alone. This page is cleared regularly. Try out your writing skills below...
+Welcome. Leave this part alone. The sandbox is cleared regularly. Try out your writing skills below...
 --->
