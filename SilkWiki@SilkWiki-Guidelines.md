@@ -11,3 +11,6 @@ Add new articles into @WIP. This is to stand a article as work in progress. When
 
 ## No nonsenses
 No nonsense can jump on to this wiki. It would cause wiki dangers against SilkWiki and me. ([[Fun@Memes]] is exempt.)
+
+## No copyrighting
+Please do not use other's content without permission or appropriate credits.
