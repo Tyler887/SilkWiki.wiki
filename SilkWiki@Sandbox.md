@@ -6,4 +6,6 @@ Click [here](https://github.com/Tyler887/SilkWiki/wiki/SilkWiki%40Sandbox/_edit)
 
 <!---
 Welcome. Leave this part alone. The sandbox is cleared regularly. Try out your writing skills below...
+
+(Please always keep the editing mode on Markdown.)
 --->
