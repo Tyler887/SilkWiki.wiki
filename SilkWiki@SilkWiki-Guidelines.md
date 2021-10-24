@@ -1,7 +1,7 @@
 Hello! Please read these guidelines before you go to making articles.
 
-## Er, no inappropriate content!
-SilkWiki is very safe for children. But I don't tolerate any adult content.
+## No strong language
+Do not use strong language, like 'f**k'. Some very mild bad language, e.g. 'damn' is acceptable.
 
 ## No testing
 Don't use SilkWiki for testing Markdown. For that, go to [[SilkWiki@Sandbox]].
